@@ -1,1 +1,1 @@
-[Project Plan](/home)
+[Project Plan](../Home)
