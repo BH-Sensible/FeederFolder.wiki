@@ -1,2 +1,16 @@
 Project Plan:
 
+  1. Decide on mechanical layout.
+  2. (optional) Modify existing mechanical layout.
+  3. Make mounts for servo motors.
+  4. Receive electrical enclosure.
+  5. Test electrical enclosure.
+  6. Decide on basic function set.
+  7. Design system architecture.
+        Break system into functional components for software coding.
+  8. Create UDT (User-Defined Data types) based on functional components
+  9. Create AOI (Add On Instructions) based on functional components
+ 
+
+
+
