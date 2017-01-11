@@ -7,7 +7,7 @@ Project Plan:
   5. Test electrical enclosure.
   6. Decide on universal function set.
   7. Design system architecture.
-        Break system into functional components for software coding.
+        * Break system into functional components for software coding.
   8. Create UDT (User-Defined Data types) based on functional components.
   9. Create AOI (Add On Instructions) based on functional components.
  10. Create basic motion profiles.
@@ -17,7 +17,8 @@ Project Plan:
  14. Design OMR electrical.
  15. Create OMR UDT.
  16. Create OMR AOI.
- 
+ 17. Build UI for HMI.
+ 18. Set up testing parameters.
  
 
 
